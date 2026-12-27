@@ -1,15 +1,5 @@
 # ESP32-LED-PushButton-Controller
 Beginner Embedded Systems project using ESP32 GPIO and push button interfacing.
-## Testing and Results
-
-The ESP32 Push Button Controlled LED project was successfully simulated using Wokwi.
-
-**Test Results:**
-- When the push button is pressed, the LED turns ON.
-- When the push button is released, the LED turns OFF.
-- The circuit responds correctly to repeated button presses.
-
-**Result:** The project successfully demonstrates digital input and output control using ESP32 GPIO pins.
 
 
 # ESP32 PUSH BUTTON CONTROLLED LED
@@ -38,3 +28,13 @@ To design and simulate a push-button-controlled LED system using the ESP32 micro
 - To understand the INPUT_PULLUP configuration.
 - To develop basic embedded C programming skills.
 - To verify circuit operation through Wokwi simulation.
+## Testing and Results
+
+The ESP32 Push Button Controlled LED project was successfully simulated using Wokwi.
+
+**Test Results:**
+- When the push button is pressed, the LED turns ON.
+- When the push button is released, the LED turns OFF.
+- The circuit responds correctly to repeated button presses.
+
+**Result:** The project successfully demonstrates digital input and output control using ESP32 GPIO pins.
