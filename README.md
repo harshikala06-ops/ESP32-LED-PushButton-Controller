@@ -216,6 +216,11 @@ The LED successfully turns ON when the push button is pressed and turns OFF when
 
 The project demonstrates successful digital input and output interfacing using the ESP32.
 
+Simulation
+Developed and tested using Wokwi ESP32 Simulator.
+
+Wokwi Project: https://wokwi.com/projects/484552913378913281
+
 ## 11. Applications
 
 The basic concepts demonstrated in this project can be extended to:
